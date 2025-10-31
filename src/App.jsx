@@ -1,15 +1,28 @@
 
+import About from './About'
 import './App.css'
+import Food_item from './Food_item'
+import Food_Page from './Food_Page'
+import FoodMenu from './FoodMenu'
+import Home from './Home'
+import Navbar from './Navbar'
+import Pizza_page from './Pizza_page'
+import Popular_dish from './Popular_dish'
 
 function App() {
  
 
   return (
-    <main class="flex justify-center gap-4 flex-col min-h-screen">
-    <h1 class="text-3xl text-center font-bold underline">React & Tailwind CSS Starter Pack</h1>
-    <p class="text-center text-xl">This is a starter pack for React & Tailwind CSS projects.</p>
-    <img src="https://bit.ly/3wsmzTy" alt="meme" class="mx-auto" />
-  </main>
+   <>
+    <Navbar/>
+    <Home/>
+    <Food_item/>
+    <Food_Page/>
+    <About/>
+    <Popular_dish/>
+    <Pizza_page/>
+    <FoodMenu/>
+   </>
   )
 }
 
